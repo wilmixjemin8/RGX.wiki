@@ -1,12 +1,14 @@
 Welcome to the RGX wiki!
 ==========================
 
+
+
  RGX
  ====
  
  RGX  is   a   Cross  Technology  invented  in  JAS  language...
  
- RGX  is   used  in   world  wide like  JDollar.
+ RGX  is   used  in   world  wide like  JDollar ,behaves like  JAVA/J2ee.
  
  
  
