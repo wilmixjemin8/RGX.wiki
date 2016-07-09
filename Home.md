@@ -6,7 +6,7 @@ Welcome to the RGX wiki!
  RGX
  ====
  
- RGX  is   a   Cross  Technology  invented  in  JAS  language...
+ RGX  is   a Technology  invented  in  JAS  language...
  
  RGX  is   used  in   world  wide like  JDollar ,behaves like  JAVA/J2ee.
  
@@ -89,7 +89,7 @@ RGX.WriteLine(Template.tiles(t));// convert  html  to template
  
  =====>RGX  also behaves  like  OPLUS and  S@...
  
- ====>  RGX  is   the  JESUS CHRIST  Technology
+
  
  consists  of  7 modules....
  
