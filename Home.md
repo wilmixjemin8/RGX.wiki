@@ -8,7 +8,7 @@ Welcome to the RGX wiki!
  
  RGX  is   a Technology  invented  in  JAS  language...
  
- RGX  is   used  in   world  wide like  JDollar ,behaves like  JAVA/J2ee.
+ RGX  is   used  in   world  wide like  JAS ,behaves like  JAVA/J2ee.
  
  
  
@@ -79,7 +79,7 @@ RGX.WriteLine(Template.tiles(t));// convert  html  to template
  
  ===> RGX  is  also used  for  webdesign  purpose...
  
- ====> RGX is  used  with JDollar.
+ ====> RGX is  used  with JWEB.
  
  ====>  RGX  also   behaves  like JAVA and  it  is   better  than  JAVA/j2ee.
  
