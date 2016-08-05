@@ -90,7 +90,6 @@ RGX.WriteLine(Template.tiles(t));// convert  html  to template
  =====>RGX  also behaves  like  OPLUS and  S@...
  
 
- 
- consists  of  7 modules....
- 
+
+ Note: RGX Cloud WebDesign is otherwise known as JSTAR. 
  
