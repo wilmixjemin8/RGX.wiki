@@ -6,7 +6,7 @@ Welcome to the RGX wiki!
  RGX
  ====
  
- RGX  is   a Technology  invented  in  JAS  language...
+ RGX  is   a Programming Language  invented  in  JAS  language...
  
  RGX  is   used  in   world  wide like  JAS ,behaves like  JAVA/J2ee.
  
@@ -85,11 +85,11 @@ RGX.WriteLine(Template.tiles(t));// convert  html  to template
  
  ====> RGX  is also  used in  solving  complex problems
  
- ====> RGX is used  with  Mobile cloud computing
+ ====> RGX is used  with  Mobile remote  webapplications
  
  =====>RGX  also behaves  like  OPLUS and  S@...
  
 
 
- Note: RGX Cloud WebDesign is otherwise known as JSTAR. 
+ Note: RGX WebDesign is otherwise known as JSTAR. 
  
