@@ -6,9 +6,9 @@ Welcome to the RGX wiki!
  RGX
  ====
  
- RGX  is   a Programming Language  invented  in  JAS  language...
+ RGX  is   a Programming Language  invented  in  GDollar p.l  language...
  
- RGX  is   used  in   world  wide like  JAS ,behaves like  JAVA/J2ee.
+ RGX  is   used  in   world  wide like  JAVA ,behaves like  JAVA/J2ee.
  
  
  
@@ -91,5 +91,3 @@ RGX.WriteLine(Template.tiles(t));// convert  html  to template
  
 
 
- Note: RGX WebDesign is otherwise known as JSTAR. 
- 
